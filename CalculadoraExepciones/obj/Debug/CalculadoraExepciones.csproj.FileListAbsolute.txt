@@ -1,0 +1,7 @@
+C:\C#\CalculadoraExepciones\CalculadoraExepciones\bin\Debug\CalculadoraExepciones.exe.config
+C:\C#\CalculadoraExepciones\CalculadoraExepciones\bin\Debug\CalculadoraExepciones.exe
+C:\C#\CalculadoraExepciones\CalculadoraExepciones\bin\Debug\CalculadoraExepciones.pdb
+C:\C#\CalculadoraExepciones\CalculadoraExepciones\obj\Debug\CalculadoraExepciones.csproj.AssemblyReference.cache
+C:\C#\CalculadoraExepciones\CalculadoraExepciones\obj\Debug\CalculadoraExepciones.csproj.CoreCompileInputs.cache
+C:\C#\CalculadoraExepciones\CalculadoraExepciones\obj\Debug\CalculadoraExepciones.exe
+C:\C#\CalculadoraExepciones\CalculadoraExepciones\obj\Debug\CalculadoraExepciones.pdb
